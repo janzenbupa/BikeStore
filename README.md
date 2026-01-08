@@ -1,5 +1,5 @@
 # BikeStore
-An API designed for a bike rental shop to manage customer orders and bike inventory.
+Hi, my name is Janzen Houchen-Wilder. This was an API designed for a bike rental shop to manage customer orders and bike inventory.
 
 
 This is built in ASP.NET Core. So far the controllers that are set up to accept GET and POST requests are the OrdersController and the BikesController. Each controller will
